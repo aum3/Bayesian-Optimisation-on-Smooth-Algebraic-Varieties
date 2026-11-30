@@ -1,2 +1,8 @@
 # Bayesian-Optimisation-on-Smooth-Algebraic-Varieties.
-Novel manifold-constrained Bayesian Optimisation method for manifolds that can be written as a level set of a smooth function which meets all requirements of the implicit function theorem. Based heavily off of INRIA's manifold tracing algorithm and the cutFEM finite element method.   
+Novel manifold-constrained Bayesian Optimisation method implicitly defined manifolds (see implicit function theorem). 
+
+<!-- Direct link -->
+[View Interactive Plot](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Main_Cycloheptane.html)
+
+<!-- Clickable static image thumbnail -->
+[![Interactive Plot Preview](preview.png)](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Main_Cycloheptane.html)
