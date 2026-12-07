@@ -13,10 +13,9 @@
 
 
 # Bayesian-Optimisation-on-Smooth-Algebraic-Varieties.
-Novel manifold-constrained Bayesian Optimisation method implicitly defined manifolds (see implicit function theorem). 
+Bayesian Optimisation method that works on implicitly defined manifolds, based off an integration between INRIA's Coxeter triangulation algorithm and the cutFEM finite elements method.
 
-
-# [View preprint](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Draft%20preprint.pdf)
+[View preprint](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Draft%20preprint.pdf)
 
 
 <!-- Direct link -->
