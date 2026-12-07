@@ -18,6 +18,9 @@ Bayesian Optimisation method that works on implicitly defined manifolds, based o
 [View preprint](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Draft%20preprint.pdf)
 
 
-<!-- Direct link -->
-# [View Cycloheptane interactive Plot](https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Main_Cycloheptane.html)
+<p align="center">
+  <a href="https://aum3.github.io/Bayesian-Optimisation-on-Smooth-Algebraic-Varieties/Draft%20preprint.pdf">
+    <img src="https://img.shields.io/badge/VIEW_PREPRINT-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="80" alt="View Preprint" />
+  </a>
+</p>
 
