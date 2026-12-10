@@ -5,10 +5,10 @@
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/afc24b23-b1df-40d4-acb4-e7ac5311997d" width="24%" />
-  <img src="https://github.com/user-attachments/assets/2cb6edb1-e9ea-47e2-8276-a491f8b19581" width="24%" />
-  <img src="https://github.com/user-attachments/assets/2c203a48-d005-4071-a851-8f73b2bee934" width="24%" />
-  <img src="https://github.com/user-attachments/assets/fa8414bf-71a5-40af-8488-a9c23f645b97" width="24%" />
+  <!-- <img src="https://github.com/user-attachments/assets/afc24b23-b1df-40d4-acb4-e7ac5311997d" width="24%" /> -->
+  <img src="https://github.com/user-attachments/assets/2cb6edb1-e9ea-47e2-8276-a491f8b19581" width="33%" />
+  <img src="https://github.com/user-attachments/assets/2c203a48-d005-4071-a851-8f73b2bee934" width="33%" />
+  <img src="https://github.com/user-attachments/assets/fa8414bf-71a5-40af-8488-a9c23f645b97" width="33%" />
 </p>
 
 
